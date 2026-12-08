@@ -1,4 +1,4 @@
-# 2. Basic HTML tags
+# 2. Basic HTML Tags
 1. Body tag
 2. Atributes
 3. Heading tag(h1-h6)
