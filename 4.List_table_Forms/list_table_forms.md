@@ -121,12 +121,91 @@ A nested list is a list placed inside another list. It is used to create hierarc
 ```
 
 
-## `2` ****
+## `2` **Tables**
+In HTML, tables are used to organize and display data in a structured format using rows and columns.
+
+Tables are particularly useful for displaying information such as student records, employee details, product prices, marksheets, and schedules.
+
+### 1️⃣ Structure of an HTML Table
+HTML provides several tags to create and organize a table.
+
+| Tag | Full Form / Meaning | Description |
+|---|---|---|
+| `<table>` | Table | Creates an HTML table. |
+| `<tr>` | Table Row | Defines a row in a table. |
+| `<th>` | Table Header | Defines a header cell. |
+| `<td>` | Table Data | Defines a data cell. |
+| `<caption>` | Table Caption | Adds a title or caption to the table. |
+```html
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>City</th>
+    </tr>
+
+    <tr>
+        <td>Rahul</td>
+        <td>20</td>
+        <td>Kolkata</td>
+    </tr>
+
+    <tr>
+        <td>Amit</td>
+        <td>21</td>
+        <td>Delhi</td>
+    </tr>
+</table>
+```
+
+### 2️⃣ Table Sections
+HTML provides three important tags to divide a table into different sections.
+| Tag | Full Form | Description |
+|---|---|---|
+| `<thead>` | Table Head | Groups the header content of a table. |
+| `<tbody>` | Table Body | Groups the main data of a table. |
+| `<tfoot>` | Table Footer | Groups footer or summary information. |
+
+```html
+<table>
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Laptop</td>
+            <td>50000</td>
+        </tr>
+
+        <tr>
+            <td>Keyboard</td>
+            <td>1000</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td>Total</td>
+            <td>51000</td>
+        </tr>
+    </tfoot>
+</table>
+```
+
+### 3️⃣ Table Attributes
+Some important HTML attributes are used to control how table cells behave.
+
+| Attribute | Description | Example |
+|---|---|---|
+| `colspan` | Makes a cell span multiple columns. | `colspan="2"` |
+| `rowspan` | Makes a cell span multiple rows. | `rowspan="2"` |
 
 
-
-
-## `3` ****
+## `3` **Forms**
 
 
 
